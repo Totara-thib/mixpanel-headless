@@ -1,0 +1,9 @@
+# Plumber configuration: the built-in defaults, with the change below.
+extends: plumber:default
+
+github:
+  controls:
+    # Release tags have no ruleset yet, a repository setting a pull request cannot
+    # change. Delete these lines once a tag ruleset protects them.
+    tagMustBeProtected:
+      enabled: false
